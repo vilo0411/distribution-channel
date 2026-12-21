@@ -1,0 +1,28 @@
+{
+  "name": "content-distributor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Phân phối content marketing lên Facebook, Instagram, Threads, YouTube",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "distribute": "tsx --env-file-if-exists=.env src/cli.ts publish",
+    "validate": "tsx --env-file-if-exists=.env src/cli.ts validate",
+    "typecheck": "tsc --noEmit",
+    "youtube:auth": "tsx --env-file-if-exists=.env scripts/youtube-auth.ts",
+    "meta:token": "tsx --env-file-if-exists=.env scripts/meta-token.ts",
+    "threads:token": "tsx --env-file-if-exists=.env scripts/threads-token.ts",
+    "threads:refresh": "tsx --env-file-if-exists=.env scripts/threads-refresh.ts",
+    "threads:schedule": "tsx scripts/threads-schedule.ts"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

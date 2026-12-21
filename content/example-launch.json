@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-year-end-sale",
+  "title": "Year End Sale — giảm đến 50%",
+  "text": "🎉 Year End Sale chính thức bắt đầu! Giảm đến 50% toàn bộ sản phẩm, chỉ từ 20/12 đến 31/12.",
+  "hashtags": ["yearendsale", "khuyenmai", "sale2026"],
+  "link": "https://example.com/sale",
+  "media": [
+    { "type": "image", "url": "https://picsum.photos/id/1080/1080/1080.jpg", "alt": "Banner Year End Sale" }
+  ],
+  "channels": {
+    "facebook": {},
+    "instagram": {
+      "text": "🎉 Year End Sale — giảm đến 50%! Link ở bio nhé 👆"
+    },
+    "threads": {
+      "text": "Year End Sale đã lên sóng 🔥 Giảm đến 50%, săn ngay trước 31/12."
+    },
+    "youtube": {
+      "title": "Year End Sale 2026 — giảm đến 50%",
+      "media": [{ "type": "video", "path": "../media/year-end-sale.mp4" }],
+      "privacy": "private",
+      "tags": ["sale", "khuyến mãi"]
+    }
+  }
+}
