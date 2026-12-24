@@ -1,5 +1,5 @@
 const { chromium } = require("playwright");
-const C = { bg:"#0B1220", bg2:"#111B33", ink:"#F4F6FB", mute:"#8FA0C2", a:"#4F8CFF", b:"#35D6B0", c:"#FFB547", d:"#FF6B8B" };
+const C = { bg:"#0A1224", bg2:"#0F1B33", ink:"#F5F7FB", mute:"#8FA0C2", a:"#4F86FF", b:"#16C784", c:"#F2B84B", d:"#5BC0EB" };
 // Biểu tượng: 1 nút gốc phân nhánh ra 4 kênh
 const mark = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
   <g stroke="${C.mute}" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7">
