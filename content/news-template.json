@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-24-template-tin-tai-chinh",
+  "title": "[MẪU] Tin tài chính — thay bằng tiêu đề thật",
+  "text": "[Dòng 1: tin chính kèm con số]\n\n• [Ý 1: chuyện gì xảy ra]\n• [Ý 2: vì sao đáng chú ý]\n• [Ý 3: ảnh hưởng đến ai]\n\n[Câu hỏi thật cho người đọc?]\n\nNguồn: [tên báo], [ngày]. Nội dung mang tính tham khảo, không phải khuyến nghị đầu tư.",
+  "hashtags": ["taichinhcanhan"],
+  "link": "https://example.com/bai-bao-goc",
+  "media": [],
+  "channels": {
+    "facebook": {},
+    "instagram": { "enabled": false, "hashtags": ["taichinhcanhan", "tinnhanhtaichinh"] },
+    "threads": { "text": "[Nhận định cụ thể có số, ≤500 ký tự]\n\n[Câu hỏi mở?]\n\nNguồn: [tên báo]" },
+    "youtube": { "enabled": false, "title": "[≤100 ký tự, có con số]", "privacy": "private" }
+  }
+}
