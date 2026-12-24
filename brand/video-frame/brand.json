@@ -1,0 +1,55 @@
+{
+  "name": "CD Demo Lab",
+  "frame": "frame.png",
+  "style": {
+    "background": "#0A1224",
+    "date": {
+      "color": "#0A1224"
+    },
+    "title": {
+      "color": "#F5F7FB",
+      "stroke": "#000000",
+      "strokeWidth": 0.12,
+      "weight": 800
+    },
+    "caption": {
+      "mode": "fill",
+      "color": "#ffffff",
+      "stroke": "#000000",
+      "activeBg": "#4F86FF",
+      "active": "#F5F7FB"
+    },
+    "source": {
+      "accent": "#4F86FF"
+    },
+    "card": {
+      "bg": [
+        "#1c2f6e",
+        "#081536"
+      ],
+      "grid": "#3b4a85",
+      "kicker": "#cbd5ff"
+    }
+  },
+  "defaults": {
+    "voice": {
+      "voice": "vi-VN-HoaiMyNeural",
+      "rate": "+10%"
+    },
+    "music": {
+      "mood": "news-corporate"
+    },
+    "musicVol": 1,
+    "mediaPolicy": "licensed"
+  },
+  "musicByTone": {
+    "down": "news-tension",
+    "up": "news-bright"
+  },
+  "musicByTopic": {
+    "vàng – tỷ giá": "news-tension",
+    "chứng khoán": "news-tech",
+    "quốc tế": "news-world",
+    "giá cả – đời sống": "news-bright"
+  }
+}
