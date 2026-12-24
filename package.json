@@ -15,7 +15,8 @@
     "meta:token": "tsx --env-file-if-exists=.env scripts/meta-token.ts",
     "threads:token": "tsx --env-file-if-exists=.env scripts/threads-token.ts",
     "threads:refresh": "tsx --env-file-if-exists=.env scripts/threads-refresh.ts",
-    "threads:schedule": "tsx scripts/threads-schedule.ts"
+    "threads:schedule": "tsx scripts/threads-schedule.ts",
+    "fb:reel-draft": "tsx --env-file-if-exists=.env scripts/fb-reel-draft.ts"
   },
   "dependencies": {
     "zod": "^4.6.7"
