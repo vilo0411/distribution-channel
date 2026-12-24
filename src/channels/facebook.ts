@@ -1,5 +1,6 @@
 import { config } from "../config.js";
 import { postForm } from "../http.js";
+import { resolveMetaToken } from "../meta-token.js";
 import type { ChannelAdapter, ResolvedPost } from "../types.js";
 
 const base = () => `https://graph.facebook.com/${config.meta.graphVersion}`;
@@ -25,7 +26,7 @@ export const facebook: ChannelAdapter = {
 
   async publish(post) {
     const { pageId, token } = config.facebook;
-    const access_token = token!;
+    const access_token = await resolveMetaToken(pageId, token!);
     const [first] = post.media;
 
     // 1 video
