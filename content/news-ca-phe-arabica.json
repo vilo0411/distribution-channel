@@ -11,8 +11,8 @@
   "channels": {
     "facebook": {},
     "instagram": {
-      "enabled": false,
-      "text": "Arabica +5,37% trong một phiên: 6.514 USD/tấn, cao nhất 7 tuần ☕\n\nVì sao tăng: real Brazil mạnh lên, khô hạn ở vùng trồng chính, El Niño được dự báo mạnh.\nĐiều cần lưu ý: tồn kho ICE vẫn cao, quỹ bán ròng Robusta cao nhất hơn 6 năm.\n\nLưu lại hoặc gửi cho người đang theo dõi giá nông sản. Link bài gốc ở bio.\n\nNguồn: MXV, theo Thời báo Tài chính Việt Nam (24/12/2026). Nội dung mang tính tham khảo, không phải khuyến nghị đầu tư.",
+      "enabled": true,
+      "text": "Arabica +5,37% trong một phiên: 6.514 USD/tấn, cao nhất 7 tuần ☕\n\nVì sao tăng: real Brazil mạnh lên, khô hạn ở vùng trồng chính, El Niño được dự báo mạnh.\nĐiều cần lưu ý: tồn kho ICE vẫn cao, quỹ bán ròng Robusta cao nhất hơn 6 năm.\n\nLưu lại hoặc gửi cho người đang theo dõi giá nông sản.\n\nNguồn: MXV, theo Thời báo Tài chính Việt Nam (24/12/2026). Nội dung mang tính tham khảo, không phải khuyến nghị đầu tư.",
       "hashtags": [
         "giacaphe",
         "taichinhcanhan",
@@ -22,23 +22,23 @@
       "media": [
         {
           "type": "image",
-          "url": "https://example.com/REPLACE/1.png",
-          "alt": "Cà phê Arabica kỳ hạn tháng 3: 6.514 USD/tấn, tăng 5,37%, cao nhất 7 tuần"
+          "url": "https://raw.githubusercontent.com/vilo0411/distribution-channel/claude/affectionate-bardeen-jmgyyl/docs/news-arabica/1.png",
+          "alt": "Cà phê Arabica tăng 5,37% trong một phiên, cao nhất 7 tuần: Arabica 6.514, Robusta 2.857 USD/tấn"
         },
         {
           "type": "image",
-          "url": "https://example.com/REPLACE/2.png",
-          "alt": "Vì sao giá tăng: real Brazil mạnh, khô hạn, El Niño"
+          "url": "https://raw.githubusercontent.com/vilo0411/distribution-channel/claude/affectionate-bardeen-jmgyyl/docs/news-arabica/2.png",
+          "alt": "Ba yếu tố được báo nhắc tới: real Brazil mạnh lên, khô hạn, El Niño"
         },
         {
           "type": "image",
-          "url": "https://example.com/REPLACE/3.png",
-          "alt": "Điều cần lưu ý: tồn kho ICE, quỹ bán ròng Robusta, nguồn cung Việt Nam"
+          "url": "https://raw.githubusercontent.com/vilo0411/distribution-channel/claude/affectionate-bardeen-jmgyyl/docs/news-arabica/3.png",
+          "alt": "Điều cần lưu ý: tồn kho ICE, quỹ bán ròng Robusta, sản lượng Việt Nam"
         },
         {
           "type": "image",
-          "url": "https://example.com/REPLACE/4.png",
-          "alt": "Góc nhìn: áp lực chốt lời ngắn hạn"
+          "url": "https://raw.githubusercontent.com/vilo0411/distribution-channel/claude/affectionate-bardeen-jmgyyl/docs/news-arabica/4.png",
+          "alt": "Góc nhìn của chuyên gia về áp lực chốt lời ngắn hạn"
         }
       ]
     },
