@@ -26,3 +26,8 @@ Nguồn duy nhất: Thời báo Tài chính Việt Nam, Văn Nam, 24/12/2026, d�
 ## Để đăng thật
 - Ảnh `content/assets/news-arabica/1-4.png` cần URL công khai; thay `https://example.com/REPLACE/` trong file JSON rồi đổi `instagram.enabled` thành `true`. Có thể đặt cùng ảnh vào `facebook.media` để bài Facebook có ảnh.
 - YouTube cần video mp4 (dựng bằng kit) rồi thêm `media` với `path`, đổi `enabled` thành `true`.
+
+## Ảnh dùng thử (không dùng để đăng thật)
+- Video thử và ảnh 1, 2 của carousel có chứa **biểu đồ của MXV lấy từ bài gốc**; bạn đã cho phép dùng chỉ để thử. Muốn đăng thật cần xin phép MXV/Thời báo Tài chính hoặc thay bằng ảnh có giấy phép.
+- Video thử nằm ở `media/test/` (đã đưa vào `.gitignore`, không commit).
+- Kit đã tải thêm một ảnh bạc (thumbnail lạc đề trong trang) và một video YouTube về chăm cây cà phê: cả hai bị loại vì không đúng tin.
