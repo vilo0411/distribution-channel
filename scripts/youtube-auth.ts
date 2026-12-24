@@ -71,6 +71,7 @@ server.listen(0, "127.0.0.1", () => {
     scope: [
       "https://www.googleapis.com/auth/youtube.upload",
       "https://www.googleapis.com/auth/youtube.readonly", // để biết token thuộc kênh nào
+      "https://www.googleapis.com/auth/youtube", // cập nhật mô tả/banner kênh (brandingSettings)
     ].join(" "),
     access_type: "offline",
     prompt: "consent",
